@@ -1,0 +1,21 @@
+{
+  "jogadores": {
+    "Ana": {
+      "senha": "123",
+      "saldo": 1000
+    },
+    "Bruno": {
+      "senha": "123",
+      "saldo": 1000
+    },
+    "Carla": {
+      "senha": "123",
+      "saldo": 1000
+    },
+    "Diego": {
+      "senha": "123",
+      "saldo": 1000
+    }
+  },
+  "historico": []
+}

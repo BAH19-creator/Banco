@@ -1,0 +1,17 @@
+.login-box {
+  max-width: 380px;
+  margin: 60px auto;
+}
+
+.login-box h1 {
+  color: #4ade80;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #9fb0a5;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
